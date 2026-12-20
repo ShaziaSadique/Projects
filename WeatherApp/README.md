@@ -1,125 +1,16 @@
-# Weather Pro 🌤️
+# React + Vite
 
-Weather Pro is a weather application built using React that allows users to check current weather conditions and explore a five-day weather forecast for different cities.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-The application uses the OpenWeatherMap API to retrieve weather information and presents it through a clean interface with weather statistics and dynamic weather icons.
+Currently, two official plugins are available:
 
-## Features
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-- **City Search:** Search for weather information by city name.
-- **Location Detection:** Get weather information based on your current geographical location.
-- **Current Weather:** View the current temperature and weather conditions.
-- **Five-Day Forecast:** Check upcoming weather conditions.
-- **Temperature Conversion:** Switch between Celsius and Fahrenheit.
-- **Weather Statistics:** View visibility, wind speed, humidity, atmospheric pressure, and feels-like temperature.
-- **Sunrise and Sunset:** Check local sunrise and sunset times.
-- **Dynamic Weather Icons:** Display icons based on current weather conditions.
-- **Loading and Error States:** Provides feedback while fetching data and when requests fail.
+## React Compiler
 
-## Tech Stack
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-| Technology | Purpose |
-|---|---|
-| React.js | Frontend development |
-| JavaScript | Application logic |
-| Vite | Development and build tool |
-| Tailwind CSS | Styling and layout |
-| Lucide React | Icons |
-| OpenWeatherMap API | Weather data |
-| Browser Geolocation API | Location detection |
+## Expanding the ESLint configuration
 
-## Project Structure
-
-```text
-weatherapp/
-│
-├── public/
-│
-├── src/
-│   ├── components/
-│   │   ├── SearchBar.jsx
-│   │   ├── Temperaturetoggle.jsx
-│   │   ├── LoadingSpinner.jsx
-│   │   ├── ErrorMessage.jsx
-│   │   ├── WeatherCard.jsx
-│   │   └── WeatherForecast.jsx
-│   │
-│   ├── hooks/
-│   │   └── useWeather.jsx
-│   │
-│   ├── services/
-│   │   └── weatherAPI.js
-│   │
-│   ├── utils/
-│   │   └── weatherUtils.js
-│   │
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-│
-├── .gitignore
-├── index.html
-├── package.json
-└── vite.config.js
-```
-
-## Getting Started
-
-Follow these steps to run the project locally.
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd weatherapp
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Configure the API key
-
-Open `src/services/weatherAPI.js` and replace the placeholder API key:
-
-```javascript
-const API_KEY = "YOUR_API_KEY";
-```
-
-Get your own API key from [OpenWeatherMap](https://openweathermap.org/api).
-
-### 5. Start the development server
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed in your terminal to access the application.
-
-## API Used
-
-Weather Pro uses the OpenWeatherMap API:
-
-- **Current Weather API:** Retrieves current weather conditions.
-- **5 Day / 3 Hour Forecast API:** Provides forecast information.
-- **Geocoding API:** Helps search for cities and retrieve geographical coordinates.
-
-API documentation: [OpenWeatherMap Documentation](https://openweathermap.org/api)
-
-## Future Improvements
-
-- Add weather-based background changes.
-- Improve the city search experience with autocomplete suggestions.
-- Add more detailed weather forecasts.
-- Add recent search history.
-
-## Author
-
-**Shazia Sadique**
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
